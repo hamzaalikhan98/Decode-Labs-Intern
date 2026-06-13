@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 4500,
+    "category": "Electronics",
+    "stock": 25,
+    "description": "Comfortable wireless headphones with clear sound"
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 8500,
+    "category": "Electronics",
+    "stock": 15,
+    "description": "Fitness tracking smart watch with modern design"
+  },
+  {
+    "id": 3,
+    "name": "Men Casual Shirt",
+    "price": 2200,
+    "category": "Fashion",
+    "stock": 40,
+    "description": "Soft cotton casual shirt for daily use"
+  }
+]

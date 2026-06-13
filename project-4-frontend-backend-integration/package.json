@@ -1,0 +1,16 @@
+{
+  "name": "project-4-frontend-backend-integration",
+  "version": "1.0.0",
+  "description": "Project 4: Full stack e-commerce app integrating React frontend with Express + MongoDB backend APIs.",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "seed": "npm run seed --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
